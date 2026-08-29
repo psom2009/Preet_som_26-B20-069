@@ -1,0 +1,4 @@
+Task 2 
+Lane detection 
+In this task we are required to write a python code using any computer vision approach to detech the two lane boundaries on an asphait road 
+and highligth the drivable area between them 
